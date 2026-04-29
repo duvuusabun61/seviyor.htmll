@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Beni Seviyor musun?</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            background-color: #ffe6f0;
+            height: 100vh;
+            overflow: hidden;
+        }
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            position: absolute;
+        }
+        #evet {
+            background-color: hotpink;
+            left: 45%;
+            top: 50%;
+        }
+        #hayir {
+            background-color: lightgray;
+            left: 55%;
+            top: 50%;
+        }
+    </style>
+</head>
+<body>
+
+<h1 style="margin-top:100px;">Beni Seviyor musun?</h1>
+
+<button id="evet" onclick="evetTikla()">EVET</button>
+<button id="hayir" onmouseover="kac()">HAYIR</button>
+
+<script>
+function evetTikla() {
+    alert("Biliyordum 😌");
+}
+
+function kac() {
+    var hayir = document.getElementById("hayir");
+    var x = Math.random() * (window.innerWidth - 100);
+    var y = Math.random() * (window.innerHeight - 100);
+    hayir.style.left = x + "px";
+    hayir.style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
